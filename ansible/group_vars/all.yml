@@ -1,0 +1,9 @@
+portal_title: "Your Title"
+portal_heading: "Your Heading"
+portal_status: "Your Status Message"
+portal_icon: "🚀"
+timezone: "America/Sao_Paulo"
+firewall_allowed_ports:
+  - { port: "22", proto: "tcp" }
+  - { port: "80", proto: "tcp" }
+  - { port: "443", proto: "tcp" }
